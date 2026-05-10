@@ -1,0 +1,23 @@
+[
+  {
+    "Название": "A Light in the Attic",
+    "Цена, GBP": 51.77,
+    "Рейтинг": 3,
+    "Наличие": "In stock",
+    "Ссылка": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html"
+  },
+  {
+    "Название": "Tipping the Velvet",
+    "Цена, GBP": 53.74,
+    "Рейтинг": 1,
+    "Наличие": "In stock",
+    "Ссылка": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+  },
+  {
+    "Название": "Soumission",
+    "Цена, GBP": 50.1,
+    "Рейтинг": 1,
+    "Наличие": "In stock",
+    "Ссылка": "https://books.toscrape.com/catalogue/soumission_998/index.html"
+  }
+]
